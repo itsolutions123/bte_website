@@ -244,3 +244,7 @@
 - Not verified: 768px and 375px; a job missing job_type or location; the pay is STILL IN THE PUBLIC API RESPONSE (hidden in the page only). Fixing that means removing pay_information from the PublicJob schema in bte_webapp (contract entry first, then code), which needs the user's go-ahead.
 - Backups: ~/backups/bte-website-html-payicons-20261124, bte-website-html-hidepay-20261124, App.jsx.bak-payicons-20261124, App.jsx.bak-hidepay-20261124, CHANGELOG.md.bak-hidepay-20261124, PROJECT_STATE.md.bak-hidepay-20261124.
 - Open: removing pay_information from the ATS public API; cleaning the stale index-*.js bundles in html/assets (needs the user's confirmation); html/assets/index-C-P0E-rx.js is an untracked leftover from the intermediate build; untracked and not ours: bte-floating-decor.patch and src/components/catWalk.js.
+
+## 2026-12-23 Careers connected to the ATS over HTTPS
+
+src/App.jsx: jobs are read from /api/v1/public/jobs (staging nginx forwards it to the ATS); Apply goes to https://ats.bigtimeempire.com/apply. Built and deployed to 8086 (index-Rh7Ifg3C.js). Previous html saved in ~/backups/bte-website-html-20261223.

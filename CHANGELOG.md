@@ -169,3 +169,7 @@
 - An intermediate version (a "Payment: ..." label with a banknote icon) was built and deployed first, then replaced the same day.
 - Deployed to 8086 (bundle index-B_AvxcqK.js / index-CSJsWXP8.css) after backups bte-website-html-payicons-20261124 (the version before the Payment label) and bte-website-html-hidepay-20261124 (the Payment-label version). Source backups: ~/backups/App.jsx.bak-payicons-20261124 and App.jsx.bak-hidepay-20261124.
 - Not checked: 768px and 375px of the cards and chips; a job with no job type or no location (the chip or line is simply omitted).
+
+## 2026-12-23 Careers connected to the ATS over HTTPS
+
+src/App.jsx: jobs are read from /api/v1/public/jobs (staging nginx forwards it to the ATS); Apply goes to https://ats.bigtimeempire.com/apply. Built and deployed to 8086 (index-Rh7Ifg3C.js). Previous html saved in ~/backups/bte-website-html-20261223.

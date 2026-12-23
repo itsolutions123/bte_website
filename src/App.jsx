@@ -272,8 +272,8 @@ function Connect() {
   );
 }
 
-const PUBLIC_JOBS_API = "http://10.0.10.37:8000/api/v1/public/jobs";
-const APPLY_URL = "http://10.0.10.37:8000/apply";
+const PUBLIC_JOBS_API = "/api/v1/public/jobs";
+const APPLY_URL = "https://ats.bigtimeempire.com/apply";
 
 // Descriptions and requirements are stored as cleaned HTML (server-side allowlist);
 // older postings are plain text. Search compares plain text, never tags or entities.
