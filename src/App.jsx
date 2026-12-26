@@ -46,7 +46,7 @@ function Navigation() {
   }, { scope: headerRef, dependencies: [isHome] });
 
   // /connect and /careers are full-page layouts with no header (user-confirmed 2026-11-15)
-  if (location.pathname === '/connect' || location.pathname === '/careers') return null;
+  if (!isHome) return null;
 
   // For sub-pages like /careers, just show a simple back navigation
   if (!isHome) {
@@ -598,6 +598,16 @@ function MainPageOld() {
   );
 }
 
+function NotFound() {
+  return (
+    <main className="flex-1 flex flex-col items-center justify-center text-center gap-4 px-6 pt-32 pb-20">
+      <h1 className="text-3xl font-bold">Page not found</h1>
+      <p>The page you're looking for doesn't exist.</p>
+      <Link to="/" className="rounded-full bg-[#141414] text-white font-semibold px-6 py-3">Back to home</Link>
+    </main>
+  );
+}
+
 function App() {
   const container = useRef();
 
@@ -609,6 +619,7 @@ function App() {
           <Route path="/" element={<MainPage />} />
           <Route path="/connect" element={<Connect />} />
           <Route path="/careers" element={<Careers />} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </div>
     </Router>
