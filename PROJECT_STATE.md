@@ -248,3 +248,7 @@
 ## 2026-12-23 Careers connected to the ATS over HTTPS
 
 src/App.jsx: jobs are read from /api/v1/public/jobs (staging nginx forwards it to the ATS); Apply goes to https://ats.bigtimeempire.com/apply. Built and deployed to 8086 (index-Rh7Ifg3C.js). Previous html saved in ~/backups/bte-website-html-20261223.
+
+## 2026-12-26 "Page not found" page
+
+src/App.jsx: unknown addresses now show "Page not found" with a "Back to home" button (catch-all route). The header shows on the home page only. Built and copied to html/; confirmed by the user in the browser. No API change. Previous html saved in ~/backups/bte-website-html-notfound-20261226 (taken before the first of two builds). Code commit 28d1d42.
